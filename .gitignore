@@ -1,0 +1,24 @@
+# Local database
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.sqbpro
+
+# Environment / secrets
+.env
+.env.*
+
+# Logs
+*.log
+debug-*.log
+
+# Go build output
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# IDE (optional)
+.vscode/
+.idea/
